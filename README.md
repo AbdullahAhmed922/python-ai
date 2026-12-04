@@ -54,7 +54,23 @@ python-ai/
 
 ## 🥐 Featured Projects
 
-### 1. AI Business Assistant — Module 2 Final Capstone ⭐
+### 1. AI Front Desk Assistant — Module 1 Capstone
+
+> *Source: [`project_m1_front_desk.py`](code/module-1/project_m1_front_desk.py) · Design: [`project-m1-part2-design.md`](docs/module-1/project-m1-part2-design.md) · Results: [`project-m1-part2-results.md`](docs/module-1/project-m1-part2-results.md)*
+
+A customer-facing automation combining deterministic speed with intelligent fallback:
+
+- **Complaint-first intent hierarchy** — Catches urgent issues and triggers immediate manager escalation
+- **Interactive `/quote` calculator** — Bulk orders, tiered discounts, and delivery fee rules with input validation
+- **Privacy-preserving routing** — Detects PII (phone/CNIC) and routes to local Ollama models for 100% data confidentiality
+
+```powershell
+uv run python code/module-1/project_m1_front_desk.py
+```
+
+---
+
+### 2. AI Business Assistant — Module 2 Final Capstone ⭐
 
 > *Source: [`project_m2_business_assistant.py`](code/project_m2_business_assistant.py) · Design: [`project-m2-final-design.md`](docs/project-m2-final-design.md) · Results: [`project-m2-final-results.md`](docs/project-m2-final-results.md)*
 
@@ -83,7 +99,7 @@ uv run python code/project_m2_business_assistant.py
 
 ---
 
-### 2. AI Content Studio — Module 2 Checkpoint Capstone
+### 3. AI Content Studio — Module 2 Checkpoint Capstone
 
 > *Source: [`project_m2_content_studio.py`](code/project_m2_content_studio.py) · Design: [`project-m2-cp1-design.md`](docs/project-m2-cp1-design.md) · Results: [`project-m2-cp1-results.md`](docs/project-m2-cp1-results.md)*
 
@@ -108,48 +124,32 @@ uv run python code/project_m2_content_studio.py
 
 ---
 
-### 3. AI Front Desk Assistant — Module 1 Capstone
-
-> *Source: [`project_m1_front_desk.py`](code/module-1/project_m1_front_desk.py) · Design: [`project-m1-part2-design.md`](docs/module-1/project-m1-part2-design.md) · Results: [`project-m1-part2-results.md`](docs/module-1/project-m1-part2-results.md)*
-
-A customer-facing automation combining deterministic speed with intelligent fallback:
-
-- **Complaint-first intent hierarchy** — Catches urgent issues and triggers immediate manager escalation
-- **Interactive `/quote` calculator** — Bulk orders, tiered discounts, and delivery fee rules with input validation
-- **Privacy-preserving routing** — Detects PII (phone/CNIC) and routes to local Ollama models for 100% data confidentiality
-
-```powershell
-uv run python code/module-1/project_m1_front_desk.py
-```
-
----
-
 ## 📚 Curriculum Map
-
-### Module 2: LLM Integration, Agents & Production AI
-
-| # | Lesson | Key Concepts | Source |
-| :---: | :--- | :--- | :--- |
-| **2.8** | First Tool-Calling Agent | LangChain tools, agentic loops, human approval gates | [`lesson_2_8_first_agent.py`](code/lesson_2_8_first_agent.py) |
-| **2.7** | Structured Extractor | Ollama JSON mode, schema validation, hallucination hunting | [`lesson_2_7_extractor.py`](code/lesson_2_7_extractor.py) |
-| **2.6** | Saved Bot | FAQ from JSON, persistent history, error logging | [`lesson_2_6_saved_bot.py`](code/lesson_2_6_saved_bot.py) |
-| **2.5** | AI Skills Toolkit | Reusable AI functions, summarization, translation, review replies | [`lesson_2_5_ai_skills.py`](code/lesson_2_5_ai_skills.py) |
-| **2.4** | Batch Writer | Automated batch generation, token accumulation, cost estimation | [`lesson_2_4_batch_writer.py`](code/lesson_2_4_batch_writer.py) |
-| **2.3** | Persona Bot | Dynamic persona switching, factual grounding | [`lesson_2_3_persona_bot.py`](code/lesson_2_3_persona_bot.py) |
-| **2.2** | Chat Memory | Multi-turn conversations, sliding-window context management | [`lesson_2_2_chat_memory.py`](code/lesson_2_2_chat_memory.py) |
-| **2.1** | First AI Call | LLM invocation, token counting, latency profiling | [`lesson_2_1_first_ai_call.py`](code/lesson_2_1_first_ai_call.py) |
 
 ### Module 1: Foundations & Interactive Business Automations
 
 | # | Lesson | Key Concepts | Source |
 | :---: | :--- | :--- | :--- |
-| **08** | Mini Chatbot | Intent hierarchy, complaint routing, human handover | [`lesson_08_mini_chatbot.py`](code/module-1/lesson_08_mini_chatbot.py) |
-| **07** | Smart Router | Local vs. cloud model routing, privacy constraints | [`lesson_07_conditions.py`](code/module-1/lesson_07_conditions.py) |
-| **06** | String Hygiene | Prompt sanitization, input cleaning | [`lesson_06_strings_prompts.py`](code/module-1/lesson_06_strings_prompts.py) |
-| **05** | Variables | State & context management with typed variables | [`lesson_05_variables.py`](code/module-1/lesson_05_variables.py) |
-| **04** | Print & Input | Dynamic prompt generation, interactive I/O | [`lesson_04_print_input.py`](code/module-1/lesson_04_print_input.py) |
-| **02** | Toolkit Setup | Python, uv, Ollama, IDE diagnostics | [`lesson_02_toolkit.py`](code/module-1/lesson_02_toolkit.py) |
 | **01** | Intro | Learning roadmap & personal vision | [`lesson_01_intro.py`](code/module-1/lesson_01_intro.py) |
+| **02** | Toolkit Setup | Python, uv, Ollama, IDE diagnostics | [`lesson_02_toolkit.py`](code/module-1/lesson_02_toolkit.py) |
+| **04** | Print & Input | Dynamic prompt generation, interactive I/O | [`lesson_04_print_input.py`](code/module-1/lesson_04_print_input.py) |
+| **05** | Variables | State & context management with typed variables | [`lesson_05_variables.py`](code/module-1/lesson_05_variables.py) |
+| **06** | String Hygiene | Prompt sanitization, input cleaning | [`lesson_06_strings_prompts.py`](code/module-1/lesson_06_strings_prompts.py) |
+| **07** | Smart Router | Local vs. cloud model routing, privacy constraints | [`lesson_07_conditions.py`](code/module-1/lesson_07_conditions.py) |
+| **08** | Mini Chatbot | Intent hierarchy, complaint routing, human handover | [`lesson_08_mini_chatbot.py`](code/module-1/lesson_08_mini_chatbot.py) |
+
+### Module 2: LLM Integration, Agents & Production AI
+
+| # | Lesson | Key Concepts | Source |
+| :---: | :--- | :--- | :--- |
+| **2.1** | First AI Call | LLM invocation, token counting, latency profiling | [`lesson_2_1_first_ai_call.py`](code/lesson_2_1_first_ai_call.py) |
+| **2.2** | Chat Memory | Multi-turn conversations, sliding-window context management | [`lesson_2_2_chat_memory.py`](code/lesson_2_2_chat_memory.py) |
+| **2.3** | Persona Bot | Dynamic persona switching, factual grounding | [`lesson_2_3_persona_bot.py`](code/lesson_2_3_persona_bot.py) |
+| **2.4** | Batch Writer | Automated batch generation, token accumulation, cost estimation | [`lesson_2_4_batch_writer.py`](code/lesson_2_4_batch_writer.py) |
+| **2.5** | AI Skills Toolkit | Reusable AI functions, summarization, translation, review replies | [`lesson_2_5_ai_skills.py`](code/lesson_2_5_ai_skills.py) |
+| **2.6** | Saved Bot | FAQ from JSON, persistent history, error logging | [`lesson_2_6_saved_bot.py`](code/lesson_2_6_saved_bot.py) |
+| **2.7** | Structured Extractor | Ollama JSON mode, schema validation, hallucination hunting | [`lesson_2_7_extractor.py`](code/lesson_2_7_extractor.py) |
+| **2.8** | First Tool-Calling Agent | LangChain tools, agentic loops, human approval gates | [`lesson_2_8_first_agent.py`](code/lesson_2_8_first_agent.py) |
 
 ---
 
@@ -193,17 +193,6 @@ uv run python code/module-1/project_m1_front_desk.py
 
 ## 📄 Documentation
 
-### Module 2
-
-| Document | Description |
-| :--- | :--- |
-| [`project-m2-final-design.md`](docs/project-m2-final-design.md) | Architecture, tool definitions, test tables for the Business Assistant |
-| [`project-m2-final-results.md`](docs/project-m2-final-results.md) | Agent error analysis, WhatsApp hallucination catches, quality tests |
-| [`project-m2-cp1-design.md`](docs/project-m2-cp1-design.md) | Content Studio design, temperature allocation, facts mapping |
-| [`project-m2-cp1-results.md`](docs/project-m2-cp1-results.md) | Factual QA validation, tone analysis, Roman Urdu evaluation |
-| [`hallucination-hunt.md`](docs/hallucination-hunt.md) | Detailed hallucination analysis from WhatsApp order extraction |
-| [`my-answers-module-2.md`](docs/my-answers-module-2.md) | Conceptual checkpoint answers for Lessons 2.1–2.4 |
-
 ### Module 1
 
 | Document | Description |
@@ -214,6 +203,17 @@ uv run python code/module-1/project_m1_front_desk.py
 | [`my-answers-module-1.md`](docs/module-1/my-answers-module-1.md) | Conceptual checkpoint answers for Module 1 |
 | [`prompt-test.md`](docs/module-1/prompt-test.md) | Prompt engineering experiments |
 | [`ollama-first-chat.md`](docs/module-1/ollama-first-chat.md) | Local LLM setup verification |
+
+### Module 2
+
+| Document | Description |
+| :--- | :--- |
+| [`project-m2-final-design.md`](docs/project-m2-final-design.md) | Architecture, tool definitions, test tables for the Business Assistant |
+| [`project-m2-final-results.md`](docs/project-m2-final-results.md) | Agent error analysis, WhatsApp hallucination catches, quality tests |
+| [`project-m2-cp1-design.md`](docs/project-m2-cp1-design.md) | Content Studio design, temperature allocation, facts mapping |
+| [`project-m2-cp1-results.md`](docs/project-m2-cp1-results.md) | Factual QA validation, tone analysis, Roman Urdu evaluation |
+| [`hallucination-hunt.md`](docs/hallucination-hunt.md) | Detailed hallucination analysis from WhatsApp order extraction |
+| [`my-answers-module-2.md`](docs/my-answers-module-2.md) | Conceptual checkpoint answers for Lessons 2.1–2.4 |
 
 ---
 
@@ -244,41 +244,41 @@ ollama pull llama3.2        # Privacy routing & support bot
 ### Run the Projects
 
 ```powershell
-# ⭐ Module 2 Final: AI Business Assistant (agentic, tool-calling)
-uv run python code/project_m2_business_assistant.py
-
-# 🥐 Module 2 Checkpoint: AI Content Studio
-uv run python code/project_m2_content_studio.py
-
 # 🏪 Module 1: AI Front Desk Assistant
 uv run python code/module-1/project_m1_front_desk.py
 
 # 📝 Module 1: Business Prompt Kit
 uv run python code/module-1/project_m1_prompt_kit.py
+
+# ⭐ Module 2 Final: AI Business Assistant (agentic, tool-calling)
+uv run python code/project_m2_business_assistant.py
+
+# 🥐 Module 2 Checkpoint: AI Content Studio
+uv run python code/project_m2_content_studio.py
 ```
 
 <details>
 <summary><strong>Run individual lessons</strong></summary>
 
 ```powershell
-# Module 2 Lessons
-uv run python code/lesson_2_8_first_agent.py      # Tool-calling agent
-uv run python code/lesson_2_7_extractor.py         # Structured extraction
-uv run python code/lesson_2_6_saved_bot.py         # Persistent bot
-uv run python code/lesson_2_5_ai_skills.py         # AI skills toolkit
-uv run python code/lesson_2_4_batch_writer.py      # Batch writer
-uv run python code/lesson_2_3_persona_bot.py       # Persona bot
-uv run python code/lesson_2_2_chat_memory.py       # Chat memory
-uv run python code/lesson_2_1_first_ai_call.py     # First AI call
-
 # Module 1 Lessons
-uv run python code/module-1/lesson_08_mini_chatbot.py
-uv run python code/module-1/lesson_07_conditions.py
-uv run python code/module-1/lesson_06_strings_prompts.py
-uv run python code/module-1/lesson_05_variables.py
-uv run python code/module-1/lesson_04_print_input.py
-uv run python code/module-1/lesson_02_toolkit.py
 uv run python code/module-1/lesson_01_intro.py
+uv run python code/module-1/lesson_02_toolkit.py
+uv run python code/module-1/lesson_04_print_input.py
+uv run python code/module-1/lesson_05_variables.py
+uv run python code/module-1/lesson_06_strings_prompts.py
+uv run python code/module-1/lesson_07_conditions.py
+uv run python code/module-1/lesson_08_mini_chatbot.py
+
+# Module 2 Lessons
+uv run python code/lesson_2_1_first_ai_call.py     # First AI call
+uv run python code/lesson_2_2_chat_memory.py       # Chat memory
+uv run python code/lesson_2_3_persona_bot.py       # Persona bot
+uv run python code/lesson_2_4_batch_writer.py      # Batch writer
+uv run python code/lesson_2_5_ai_skills.py         # AI skills toolkit
+uv run python code/lesson_2_6_saved_bot.py         # Persistent bot
+uv run python code/lesson_2_7_extractor.py         # Structured extraction
+uv run python code/lesson_2_8_first_agent.py      # Tool-calling agent
 ```
 
 </details>

@@ -1,0 +1,9 @@
+{
+  "name": "Sweet Crumbs",
+  "currency": "PKR",
+  "items": {
+    "cupcake": 250,
+    "brownie": 300,
+    "chocolate cake": 1500
+  }
+}

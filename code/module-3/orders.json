@@ -1,0 +1,34 @@
+[
+  {
+    "is_order": true,
+    "customer_name": "Ali",
+    "address": "house 12 Gulberg",
+    "items": [
+      {
+        "item": "cupcakes",
+        "quantity": 2
+      },
+      {
+        "item": "chocolate cake",
+        "quantity": 1
+      }
+    ],
+    "phone": ""
+  },
+  {
+    "is_order": true,
+    "customer_name": "",
+    "address": "Model Town",
+    "items": [
+      {
+        "item": "pizza",
+        "quantity": 1
+      },
+      {
+        "item": "brownies",
+        "quantity": 2
+      }
+    ],
+    "phone": ""
+  }
+]
